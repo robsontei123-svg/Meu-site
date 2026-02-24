@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Andreia, minha noiva com amor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #ff4d6d;
+            --secondary-color: #fff0f3;
+            --text-color: #2b2d42;
+            --accent-color: #c9184a;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--secondary-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: var(--text-color);
+        }
+
+        /* Container da Carta */
+        .envelope {
+            width: 90%;
+            max-width: 600px;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+            border-top: 8px solid var(--primary-color);
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        /* Estilo da Cartinha */
+        .letter-header {
+            text-align: right;
+            font-style: italic;
+            margin-bottom: 30px;
+            color: #777;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--accent-color);
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .content p {
+            line-height: 1.8;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+
+        /* Elementos Profissionais (Linguagens) */
+        .tech-stack {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: #f0f0f0;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            color: #555;
+            transition: 0.3s;
+        }
+
+        .badge:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: var(--accent-color);
+        }
+
+        /* Animação simples */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Botão Interativo */
+        .heart-btn {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 20px auto;
+            display: block;
+            transition: transform 0.2s;
+        }
+
+        .heart-btn:hover {
+            transform: scale(1.1);
+            background: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="envelope">
+        <div class="letter-header">
+            <p id="date"></p>
+        </div>
+
+        <main class="content">
+            <h1>Querida Andreia,</h1>
+            
+            <p>
+                Vida, já passamos por momentos bons e ruins, mas ainda estamos aqui juntinhos como sempre, você é a mulher que sempre sonhei para mim.
+                E hoje sou o homen mais feliz desse mundo, pois vou casar com a quela que será a noiva mais linda do mundo, e poder gritar para todo mundo ouvir <span class="highlight">VOCÊ É MINHA MULHER</span> , e assim viver uma vida toda ao seu lado.
+            </p>
+
+            <p>
+                Quero te agradecer por ser essa pessoa incrível.
+                Amo voce á bastante tempo, e quero amar por muito mais.
+                Obrigado por cada sorriso e por me apoiar em todos os momentos.
+            </p>
+
+            <p>
+                Você é minha flor de Flamboyant .
+            </p>
+
+            <button class="heart-btn" onclick="surpresa()">Clique para um segredo</button>
+        </main>
+
+        <div class="footer">
+            Com todo o meu amor, <br>
+            Robson ❤️
+        </div>
+
+        <div class="tech-stack">
+            <span class="badge">❤️</span>
+            <span class="badge">❤️</span>
+            <span class="badge">❤️</span>
+            <span class="badge">❤️</span>
+            <span class="badge">❤️</span>
+        </div>
+    </div>
+
+    <script>
+        // Define a data atual automaticamente
+        const d = new Date();
+        const dataFormatada = d.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
+        document.getElementById("date").innerHTML = dataFormatada;
+
+        // Função de interatividade
+        function surpresa() {
+            alert("Andreia, você é a melhor coisa que me aconteceu, minha noiva mais linda!❤️");
+        }
+    </script>
+</body>
+</html>
